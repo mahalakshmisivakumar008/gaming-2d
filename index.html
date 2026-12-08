@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101923">
+    <meta name="description" content="A four-track, single-screen arcade racing game.">
+    <title>Velocity Circuit</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="page-heading">
+        <p class="eyebrow">ARCADE RACING</p>
+        <h1>Velocity Circuit</h1>
+      </header>
+      <section class="game-frame" aria-label="Racing game">
+        <canvas id="game-canvas" width="1000" height="600" tabindex="0"
+          aria-label="Velocity Circuit. Use the arrow keys or WASD to drive.">
+          Your browser does not support HTML Canvas. Please use a modern browser.
+        </canvas>
+      </section>
+      <p class="page-note">Four circuits. One clean run. Keep it on the road.</p>
+    </main>
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
